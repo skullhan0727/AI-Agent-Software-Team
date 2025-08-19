@@ -1,0 +1,17 @@
+Problem:
+{problem}
+
+Current implementation:
+```cpp
+{code}
+Test failures:
+{failure_type}: {failure_message}
+Please follow this process to fix the code:
+
+First, analyze the test failure and identify the specific issue
+Explain your understanding of why the current implementation fails
+Develop a strategy to address the issue
+Implement your fix with clear comments explaining your changes
+Verify that your solution addresses the test failure
+
+Please update the code to pass the tests.
